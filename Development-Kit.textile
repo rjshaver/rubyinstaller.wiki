@@ -59,7 +59,12 @@ h4. 4. Run Installation Scripts
 
 h4. 5. Test Installation
 
-* Confirm your Ruby environment is correctly using the DevKit by running @gem install json --platform=ruby@.  JSON should install correctly and you should see @with native extensions@ in the screen messages.  Next run @ruby -rrubygems -e "require 'json'; puts JSON.load('[42]').inspect"@ to confirm that the json gem is working.
+* Confirm your Ruby environment is correctly using the DevKit by running @gem install json --platform=ruby@.  JSON should install correctly and you should see @with native extensions@ in the screen messages.  Next run 
+
+'''
+@ruby _**-rrubygems**_ -e "require 'json'; puts JSON.load('[42]').inspect"@
+'''
+ to confirm that the json gem is working.
 
 h4. Troubleshooting
 
