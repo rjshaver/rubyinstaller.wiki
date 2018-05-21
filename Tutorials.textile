@@ -1,0 +1,30 @@
+* "Installing Ruby 1.9 and Rails 3 on Windows":http://pragmaticstudio.com/blog/2010/9/23/install-rails-ruby-windows by Mike Clark (Pragmatic Studios)
+* "Ruby1.9.2, Rails 3, SQLite3 and msysGit":http://www.wiki.devchix.com/index.php?title=Windows_-_Rails_3 by DevChix
+(just avoid msysGit @autocrlf@, set it to @false@)
+* "Ruby 1.9.2 and MongoDB experience under Windows":http://www.richardfawcett.net/2010/10/08/installing-ruby-for-mongodb-use-on-windows/ by Richard Fawcett
+* "Instalando Ruby 1.9.2 y Rails en Windows":https://github.com/rubyperu/rubyperu.github.com/wiki/Instalacion-en-Windows by Ruby-Peru group (Spanish)
+* "Ruby on Windows":http://pinoyrb.org/ruby/ruby-on-windows by Bryan Bibat
+* "Getting Started With Rails and SQLite3 on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-sqlite3/ by Luis Lavena
+* "Installing MySQL on Windows 7 x64 and using Ruby with it":http://blog.mmediasys.com/2011/07/07/installing-mysql-on-windows-7-x64-and-using-ruby-with-it/ by Luis Lavena
+* "Getting Started With Rails and MySQL on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-mysql/ by Luis Lavena
+* "Installing Ruby 1.9.1, Rails 2.3.2, and Postgres":http://blog.smajn.net/2009/07/installing-ruby-191-rails-232-and.html by Matt Haley
+* "Installing Rails on Windows – The complete tutorial – Part 1: Installing Ruby and rubygems":http://blog.revocab.com/2010/11/13/installing-rails-on-windows-the-complete-tutorial-part-1-installing-ruby-and-rubygems/ by Máté Solymosi
+* "Installing Rails on Windows – The complete tutorial – Part 2: Installing Rails and gems for MySQL and SQLite":http://blog.revocab.com/2010/11/13/installing-rails-on-windows-the-complete-tutorial-part-2-installing-rails/ by Máté Solymosi
+* "Installing latest RMagick using RubyInstaller and DevKit with ruby 1.9.x":http://www.waydotnet.com/blog/2010/02/rmagick-on-ruby-1-9-1-i386-mingw32-work-d/ by Carlo Bertini
+* "Installing latest RMagick using RubyInstaller and DevKit":http://phosphor-escence.blogspot.com/2010/10/install-rmagick-on-mingw-and-msys.html by Youhei Kondou
+* "How to build and compile your own sqlite3 gem on windows":http://programming-gone-awry.blogspot.com/2009/05/how-to-install-sqlite3-binaries-on-ruby.html by Roger Pack
+* "How to build and compile your own mysql gem on windows":http://programming-gone-awry.blogspot.com/2009/05/mingw-ruby-1918-how-to-install-mysql.html by Roger Pack
+* "RubyInstaller: Getting mysql gem to build its native extensions":http://humanzz.spaces.live.com/blog/cns!82322F9506CB0449!1744.entry?&_c02_vws=1 by Ahmed Sobhi
+* "How to install the mingw devkit":http://programming-gone-awry.blogspot.com/2009/05/ruby-19-one-click-installer.html by Roger Pack
+* "Installing Ruby 1.9.1 and Development Kit on Windows 7":http://geeksharp.com/2010/01/18/windows-ruby-native-gems-1-9-1/ by Scott W. Anderson
+* "Go from Zero to Rails 3 on Windows in 600 seconds":http://matt-hulse.com/articles/2010/01/30/from-zero-to-rails3-on-windows-in-600-seconds/ by Matt Hulse
+* "Rails RC and Ruby 1.9.2 on Windows using RubyInstaller":http://skim.la/2010/08/21/rails-3-rc-on-windows-using-rubyinstaller-192/ by skim
+* "Running Rails 3 on Windows":http://accidentaltechnologist.com/ruby-on-rails/running-rails-3-on-windows/ by Rob Bazinet
+* "Installing Curb with Ruby 1.9.1 in Windows":http://beginrescue.blogspot.com/2010/07/installing-curb-with-ruby-191-in.html by Pete Higgins
+* "Ruby 1.9.1 on Windows with Rails, MS SQL Server and Cucumber":http://blog.lovor.net/ruby-191-on-windows-with-rails-ms-sql-server by Dušan Majkić
+* "Ruby version manager for Windows":http://www.ruby-on-rails-outsourcing.com/2010/07/28/ruby-version-manager-for-windows/ by William Notowidagdo (Kiranatama)
+* "Installing Ruby on Rails on Windows 2008 x64 with IIS7.0 and SQLServer":http://www.10pines.com/blog/posts/deploy-ruby-on-rails-on-windows-2008-server-and-iis-7-0 by Emilio Gutter (10Pines)
+* "Installing Thin/EventMachine on Ruby 1.9.2 on Windows":http://phrogz.net/building-thin-on-windows-ruby-1.9.2 by Gavin Kistner (phrogz.net)
+* "Video: Basic Ruby 1.9.2 Install on Windows 7 with RubyInstaller":http://www.youtube.com/watch?v=Bnav4Hw7NdY by Peter Cooper (rubyinside.com).
+* "Installing ruby-opengl in Ruby 1.9.2":https://groups.google.com/d/msg/rubyinstaller/vMR5mQVA_88/aZqLyjyQiSYJ by Tomasz Błajek
+* "Debug Ruby and QT using GDB on Windows":http://jmthomas77.blogspot.com/2011/08/ruby-qt-windows-oh-my.html by Jason Thomas

@@ -1,0 +1,13 @@
+* "Mailing list":http://groups.google.com/group/rubyinstaller
+
+* "The RubyInstaller wiki":http://wiki.github.com/oneclick/rubyinstaller
+
+* "Twitter":https://twitter.com/search?q=rubyinstaller
+
+* Blogs
+** "Luis Lavena":http://blog.mmediasys.com/
+** "Roger Pack":http://programming-gone-awry.blogspot.com/
+** "Fabio Akita":http://akitaonrails.com/
+** "Matt Haley":http://blog.smajnr.net/
+** "The Ruby on Windows blog":http://rubyonwindows.blogspot.com/
+** "Matt Hulse":http://matt-hulse.com/

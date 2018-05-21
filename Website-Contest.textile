@@ -1,0 +1,57 @@
+Hey!, designers that want to participate on the "Help One-Click Ruby Installer to get a New Home!":http://pledgie.com/campaigns/4435 , please feel free to add your own creations here (using textile images). Good luck!
+
+h2. Proposals:
+
+*NO MORE PROPOSALS ARE ACCEPTED*
+
+Entry is now closed and voting has started.
+
+*Voting has ended* Please go "here":http://blog.mmediasys.com/2009/07/25/rubyinstaller-voting-is-over-and-the-results-are/ to read about the results
+
+h3. Thuva Tharma
+
+You can see my submission "here":http://www.webability.ca/previews/ruby_installer/layout_one_preview.gif.
+
+I found out about this contest a little late. I only had time to work on the homepage mockup. I focused most of my energy on organizing the content in the simplest way I could. I hope that the community likes the end result.
+
+h3. Ben Alpert
+
+I designed and implemented a solution in HTML and CSS based on the colors found in the official _ruby-lang.org_ website. Unlike the other designers, I tried to give my design a very accessible, human feel so that prospective users aren't scared off by a flashy page that seems to be selling a product. For the same reason, I also tried to keep the page size down so it will fit on smaller monitors. Since I already implemented the web code using the flexible YUI grids system, it renders quite nicely cross-browser (tested in Chrome, Safari, Firefox, and IE!), little work will be needed to finalize it and integrate it with Radiant if my design is chosen.
+
+You can view the design "on my website":http://spicyj.pers0nal.info/ri/ (note that both the Get Help and Contribute pages have been written and have content, but the Knowledge Base page includes only placeholder text to illustrate the layout).
+
+h3. Silviu Postavaru
+
+I wrote about the process "here":http://bellowingandgroaning.com/articles/4-ruby-installer-design-proposal
+
+The proposal is a webby generated page(haml + sass) and can be seen "here":http://bellowingandgroaning.com/clients/roci/index.html
+
+h3. Francesco Agnoletto
+
+I have uploaded the .jpg preview "here":http://share.betadesignstudio.com/oneClick/
+
+The contents can change, i have made some examples. 
+
+
+h3. Pavel Maček
+
+Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind.
+
+I tried to keep it simple, however visually appealing and well organized in the first place. I paid attention to good typography and information value. The text content is only illustrational.
+
+I did mockup for "homepage":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png and for one of the subpages, "about page":http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png with subnavigation, breadcrumbs (maybe not necessesary for this small web)  etc. to show how subpage could look like.
+
+Here you can see, how would the web look like in your browser: "browser preview":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.html It's only preview, no coded pages.
+
+I divided web into five sections and each could have own subpages. I include context navigation in footer for quick navigating from bottom of the page.
+
+About the logo: I like it, but I was not sure about the shape of ruby gem. So I tried to make better shape and I also adjusted type little bit. Of course, original logo can be used if decided.
+
+All the icons and illustration (in the header), is my own work. The wooden box with gems and papers (documentation, code ...) should show, that RubyInstaller packages all stuff needed for installation of Ruby. I tried to keep these illustrations decent and not glossy.
+
+Design is based on grid, so I can code it real quite using Blueprint CSS Framework in case the design will be selected.
+
+EDIT: I add few words about the design, to explain my 	intention clearly.
+
+It was fun doing this. I hope you will like it. Kind regards, Pavel.
+
